@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Throttle — Support &amp; Privacy</title>
+<style>
+  :root { --bg:#0E0F12; --card:#16181C; --line:#262a30; --text:#EDEEF0; --sub:#9aa0a8; --amber:#FFB020; --red:#FF3B30; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.65; }
+  .wrap { max-width:720px; margin:0 auto; padding:48px 22px 80px; }
+  header { display:flex; align-items:center; gap:14px; margin-bottom:8px; }
+  .mark { width:46px; height:46px; border-radius:12px; background:#0B0B0C;
+    display:flex; align-items:center; justify-content:center; flex:0 0 auto;
+    border:1px solid var(--line); }
+  .mark span { font-weight:800; font-size:24px;
+    background:linear-gradient(135deg,#FFC24B,#FF8A1E 55%,#FF3B30);
+    -webkit-background-clip:text; background-clip:text; color:transparent; font-style:italic; }
+  h1 { font-size:24px; margin:0; letter-spacing:-0.02em; }
+  .tagline { color:var(--sub); font-size:14px; margin:2px 0 0; }
+  nav { margin:26px 0 34px; display:flex; gap:10px; }
+  nav a { color:var(--amber); text-decoration:none; font-size:14px; font-weight:600;
+    border:1px solid var(--line); padding:7px 14px; border-radius:999px; }
+  nav a:hover { border-color:var(--amber); }
+  section { background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:26px 24px; margin-bottom:22px; }
+  h2 { font-size:19px; margin:0 0 6px; letter-spacing:-0.01em; }
+  h3 { font-size:15px; margin:22px 0 4px; color:var(--amber); }
+  p, li { color:var(--text); font-size:15px; }
+  .sub { color:var(--sub); }
+  a.link { color:var(--amber); }
+  ul { padding-left:20px; }
+  li { margin:6px 0; }
+  .q { font-weight:600; margin-top:16px; }
+  .a { color:var(--sub); margin-top:2px; }
+  .mail { display:inline-block; margin-top:8px; font-weight:600; color:var(--amber);
+    text-decoration:none; }
+  footer { color:var(--sub); font-size:13px; text-align:center; margin-top:34px; }
+  .eff { color:var(--sub); font-size:13px; margin:0 0 14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="mark"><span>T</span></div>
+    <div>
+      <h1>Throttle</h1>
+      <p class="tagline">GPS Speedometer — Support &amp; Privacy</p>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#support">Support</a>
+    <a href="#privacy">Privacy</a>
+  </nav>
+
+  <section id="support">
+    <h2>Support</h2>
+    <p class="sub">Questions, bugs, or feedback? We're a small team and we read every message.</p>
+    <a class="mail" href="mailto:aatomyan@gmail.com">aatomyan@gmail.com</a>
+
+    <h3>Common questions</h3>
+    <p class="q">How do I change the gauge style?</p>
+    <p class="a">Swipe left or right on the speedometer to switch between the six gauge themes.</p>
+
+    <p class="q">How do I name my vehicle?</p>
+    <p class="a">Tap "Name your car" at the top of the screen, type a name, and save. It sticks across launches.</p>
+
+    <p class="q">How do speed-camera alerts work?</p>
+    <p class="a">As you approach a known speed camera, Throttle shows a banner and speaks a heads-up. Camera locations come from OpenStreetMap, so coverage varies by area.</p>
+
+    <p class="q">How does the 0-60 timer work?</p>
+    <p class="a">Come to a full stop, then accelerate hard. Throttle times your 0-60 automatically and saves your best. Open it with the stopwatch icon.</p>
+
+    <p class="q">Why is my speed slightly different from my car's speedometer?</p>
+    <p class="a">Throttle uses GPS, which can differ by a few mph from a vehicle's speedometer. Car speedometers often read slightly high by design. Accuracy depends on GPS signal.</p>
+
+    <p class="a" style="margin-top:18px;">Throttle is not a certified or legal measuring device and shouldn't replace your vehicle's instruments. Never handle your phone while driving — mount it or let a passenger help.</p>
+  </section>
+
+  <section id="privacy">
+    <h2>Privacy Policy</h2>
+    <p class="eff">Effective December 13, 2026</p>
+    <p>Throttle is built to respect your privacy. <strong>We do not collect, store, sell, or share your personal information.</strong> There are no accounts, and we don't use advertising or third-party tracking.</p>
+
+    <h3>Location</h3>
+    <p>Throttle uses your device location, while the app is in use, to show your live speed and trip statistics and to warn you when you approach a known speed camera. Your location is processed <strong>on your device</strong> and is never stored on our servers.</p>
+
+    <h3>Speed-camera data</h3>
+    <p>To show nearby speed cameras, the app sends your approximate location to the OpenStreetMap Overpass API to retrieve camera locations in your area. Only coordinates are sent — no name, device ID, or other identifying information — and the results are cached on your device so it works offline. Camera data is provided by <a class="link" href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors.</p>
+
+    <h3>Data we don't collect</h3>
+    <ul>
+      <li>No account, email, or login.</li>
+      <li>No analytics or advertising SDKs.</li>
+      <li>No selling or sharing of any data.</li>
+      <li>Trip stats and your saved vehicle name are stored only on your device.</li>
+    </ul>
+
+    <h3>Children</h3>
+    <p>Throttle is not directed at children and does not knowingly collect information from anyone.</p>
+
+    <h3>Changes</h3>
+    <p>If this policy changes, we'll update this page and the effective date above.</p>
+
+    <h3>Contact</h3>
+    <p>Questions about privacy? Email <a class="link" href="mailto:aatomyan@gmail.com">aatomyan@gmail.com</a>.</p>
+  </section>
+
+  <footer>© 2026 Arthur Atomyan · Throttle</footer>
+</div>
+</body>
+</html>
